@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumbai Street Food Guide - The Local Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video id="bg-video" autoplay muted loop playsinline preload="auto">
+        <source src="bg.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <audio id="bg-audio" loop preload="auto">
+        <source src="bg-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+    
+    <div class="video-overlay"></div>
+    
+    <div class="sound-control">
+        <button id="sound-toggle" class="sound-btn" title="Toggle Sound">
+            <span id="sound-icon">🔇</span>
+        </button>
+    </div>
+    <div class="container">
+        <header>
+            <h1>🍛 Mumbai Street Food Guide</h1>
+            <p>Your local companion for navigating Mumbai's amazing street food scene</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Welcome! I'm your Mumbai street food guide. Ask me about:
+                        <ul>
+                            <li>🗣️ Local slang translation</li>
+                            <li>📍 Area recommendations</li>
+                            <li>💰 Food prices</li>
+                            <li>🛡️ Safety tips</li>
+                        </ul>
+                        Try asking: "What does cutting chai mean?" or "Where to eat in Bandra?"
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Ask about Mumbai street food..." />
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+
+        <div class="quick-actions">
+            <button class="action-btn" data-query="What does bindaas mean?">🤙 Bindaas</button>
+            <button class="action-btn" data-query="Scene kya hai meaning?">🎬 Scene Kya Hai</button>
+            <button class="action-btn" data-query="Where to eat in Dadar?">📍 Dadar Food</button>
+            <button class="action-btn" data-query="Local train rush hai?">🚆 Train Rush</button>
+        </div>
+
+        <footer>
+            <p>Built with local Mumbai knowledge • Powered by Subhajyoti Mondal</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

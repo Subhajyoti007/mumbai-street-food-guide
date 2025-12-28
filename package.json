@@ -1,0 +1,18 @@
+{
+  "name": "mumbai-street-food-guide",
+  "version": "1.0.0",
+  "description": "A local guide for Mumbai street food with cultural context and slang translation",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node src/index.js",
+    "dev": "node --watch server.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["mumbai", "street-food", "local-guide", "culture", "slang"],
+  "author": "Local Guide Project",
+  "license": "MIT",
+  "dependencies": {
+    "readline": "^1.3.0"
+  }
+}
